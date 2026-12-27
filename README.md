@@ -1,13 +1,5 @@
 <p align="center">
-  <img src="./cards/hero.svg" width="100%" alt="Francisco Branco" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Francisco-Branco-2"><img src="./cards/tile-code.svg" width="32%" alt="CODE" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/-francisco-branco-2005-/"><img src="./cards/tile-finance.svg" width="32%" alt="FINANCE" /></a>
-  &nbsp;
-  <a href="https://github.com/Francisco-Branco-2"><img src="./cards/tile-learn.svg" width="32%" alt="LEARN" /></a>
+  <img src="./assets/contribution-orbit.svg" width="100%" alt="Animated public GitHub contribution calendar: a space probe scans the contribution grid" />
 </p>
 
 ---
