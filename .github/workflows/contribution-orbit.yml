@@ -1,0 +1,33 @@
+name: Refresh contribution orbit
+
+on:
+  schedule:
+    - cron: '29 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-orbit
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+      - name: Regenerate from public GitHub contributions
+        run: python3 scripts/generate_contribution_animation.py --user Francisco-Branco-2
+      - name: Commit only when calendar changes
+        run: |
+          if git diff --quiet -- assets/contribution-orbit.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-orbit.svg
+          git commit -m "Refresh contribution orbit"
+          git push
