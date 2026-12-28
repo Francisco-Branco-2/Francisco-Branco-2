@@ -19,7 +19,7 @@ I'm Francisco, a Computer Engineering student at UBI.
 
 ### Next
 
-Exploring machine learning, computer vision and intelligent robotics.
+‣ Exploring Machine Learning, Computer Vision 
 
 ---
 
