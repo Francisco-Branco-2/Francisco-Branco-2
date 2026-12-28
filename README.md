@@ -1,6 +1,7 @@
 ### About
+Hello there 👋
 
-I'm Francisco, a Computer Engineering student at UBI (halfway through the degree), originally from Águeda, Aveiro. Curious about how things are built, with a growing interest in artificial intelligence, machine learning and intelligent robotics.
+I'm Francisco, a Computer Engineering student at UBI.
 
 ### 🧰 Tech Tools
 
