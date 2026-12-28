@@ -5,14 +5,15 @@ I'm Francisco, a Computer Engineering student at UBI (halfway through the degree
 ### 🧰 Tech Tools
 
 <p>
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Python-Light.svg" width="36" height="36" alt="Python" title="Python" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/CPP.svg" width="36" height="36" alt="C++" title="C++" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/C.svg" width="36" height="36" alt="C" title="C" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/OCaml.svg" width="36" height="36" alt="OCaml" title="OCaml" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Git.svg" width="36" height="36" alt="Git" title="Git" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Linux-Light.svg" width="36" height="36" alt="Linux" title="Linux" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Bash-Light.svg" width="36" height="36" alt="Bash" title="Bash" />
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Docker.svg" width="36" height="36" alt="Docker" title="Docker" />
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Python-Dark.svg" width="56" height="56" alt="Python" title="Python" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/C.svg" width="56" height="56" alt="C" title="C" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/CPP.svg" width="56" height="56" alt="C++" title="C++" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Rust.svg" width="56" height="56" alt="Rust" title="Rust" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Git.svg" width="56" height="56" alt="Git" title="Git" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Linux-Dark.svg" width="56" height="56" alt="Linux" title="Linux" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Bash-Dark.svg" width="56" height="56" alt="Bash" title="Bash" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Docker.svg" width="56" height="56" alt="Docker" title="Docker" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/LaTeX-Dark.svg" width="56" height="56" alt="LaTeX" title="LaTeX" />
 </p>
 
 ### Next
