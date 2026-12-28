@@ -9,7 +9,6 @@ I'm Francisco, a Computer Engineering student at UBI.
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/C.svg" width="40" height="40" alt="C" title="C" />&nbsp;
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/CPP.svg" width="40" height="40" alt="C++" title="C++" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Rust.svg" width="40" height="40" alt="Rust" title="Rust" />&nbsp;
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Git.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Linux-Dark.svg" width="40" height="40" alt="Linux" title="Linux" />&nbsp;
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Bash-Dark.svg" width="40" height="40" alt="Bash" title="Bash" />&nbsp;
