@@ -408,6 +408,7 @@
 <rect x="929.91" y="134.28" width="14.35" height="14.35" rx="3" fill="#1b2430"/>
 <rect x="947.45" y="29" width="14.35" height="14.35" rx="3" fill="#4ade80"/>
 <rect x="947.45" y="46.55" width="14.35" height="14.35" rx="3" fill="#4ade80"/>
+<rect x="947.45" y="64.09" width="14.35" height="14.35" rx="3" fill="#1b2430"/>
 <circle class="motion" cx="217.65" cy="123.91" r="9.04" fill="none" stroke="#65f39a" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.00935;0.04250;1" begin="1.8s" dur="20s" repeatCount="indefinite"/></circle>
 <circle class="motion" cx="217.65" cy="185" r="2.6" fill="#8df9b4" opacity="0"><animate attributeName="cy" values="185;123.91;123.91" keyTimes="0;0.01900;1" begin="1.8s" dur="20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.00285;0.01900;1" begin="1.8s" dur="20s" repeatCount="indefinite"/></circle>
 <circle class="motion" cx="217.65" cy="123.91" r="9.04" fill="none" stroke="#65f39a" stroke-width="1.5" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.00935;0.04250;1" begin="17.96s" dur="20s" repeatCount="indefinite"/></circle>
