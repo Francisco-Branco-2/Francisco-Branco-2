@@ -15,6 +15,15 @@
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/LaTeX-Dark.svg" width="40" height="40" alt="LaTeX" title="LaTeX" />
 </p>
 
+### 📚 Libraries
+
+<p>
+  <img src="./assets/libraries/numpy.svg" width="40" height="40" alt="NumPy" title="NumPy" />&nbsp;
+  <img src="./assets/libraries/pandas.svg" width="40" height="40" alt="pandas" title="pandas" />&nbsp;
+  <img src="./assets/libraries/matplotlib.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib" />&nbsp;
+  <img src="./assets/libraries/scikitlearn.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn" />
+</p>
+
 ### Next
 
 ‣ Exploring Machine Learning, Computer Vision 
