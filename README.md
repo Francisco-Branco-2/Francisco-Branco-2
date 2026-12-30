@@ -5,9 +5,9 @@
 ### 🌐 Languages
 
 <p>
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/C.svg" width="40" height="40" alt="C" title="C" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/CPP.svg" width="40" height="40" alt="C++" title="C++" />
+  <img src="./assets/technology/python.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
+  <img src="./assets/technology/c.svg" width="40" height="40" alt="C" title="C" />&nbsp;
+  <img src="./assets/technology/cplusplus.svg" width="40" height="40" alt="C++" title="C++" />
 </p>
 
 <picture>
