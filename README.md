@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/francisco-branco.svg" width="100%" alt="Francisco Branco — A ship in harbor is safe, but that is not what ships are built for" />
+</p>
+
 ### About
 Hello there 👋
 
