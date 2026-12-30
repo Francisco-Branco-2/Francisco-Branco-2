@@ -2,11 +2,7 @@
   <img src="./assets/francisco-branco.svg" width="850" alt="Francisco Branco — #   Hello there ! 👋  #" />
 </p>
 
-### About
-
-I'm Francisco, a Computer Engineering student at UBI.
-
-### 🧰 Tech Tools
+### 🧰 Languages 
 
 <p>
   <img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/Python-Dark.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
