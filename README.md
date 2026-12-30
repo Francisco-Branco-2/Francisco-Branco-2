@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="./assets/francisco-branco.svg" width="100%" alt="Francisco Branco — A ship in harbor is safe, but that is not what ships are built for" />
+  <img src="./assets/francisco-branco.svg" width="620" alt="Francisco Branco — #   Hello there ! 👋  #" />
 </p>
 
 ### About
-Hello there 👋
 
 I'm Francisco, a Computer Engineering student at UBI.
 
