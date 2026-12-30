@@ -11,8 +11,8 @@
 </p>
 
 <picture>
-  <source media="(max-width: 640px)" srcset="./assets/skills-mobile.svg?v=2">
-  <img src="./assets/skills.svg?v=2" alt="Libraries: NumPy, pandas, Matplotlib, scikit-learn. Tech Tools: Git, GitHub, Linux, Docker, Bash, LaTeX.">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Francisco-Branco-2/Francisco-Branco-2/d73892e5268d33f3476dc00490f2f206aaf81025/assets/skills-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Francisco-Branco-2/Francisco-Branco-2/d73892e5268d33f3476dc00490f2f206aaf81025/assets/skills.svg" alt="Libraries: NumPy, pandas, Matplotlib, scikit-learn. Tech Tools: Git, GitHub, Linux, Docker, Bash, LaTeX.">
 </picture>
 
 ### Next
