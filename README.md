@@ -24,7 +24,7 @@ I'm Francisco, a Computer Engineering student at UBI.
 
 ### Contact
 
-<a href="https://www.linkedin.com/in/franciscorbranco/"><img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/LinkedIn.svg" width="46" height="46" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/franciscorbranco/"><img src="https://raw.githubusercontent.com/Francisco-Branco-2/skill-icons/main/icons/LinkedIn.svg" width="40" height="40" alt="LinkedIn" /></a>
 
 ---
 
