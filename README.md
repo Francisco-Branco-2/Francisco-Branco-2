@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/francisco-branco.svg" width="850" alt="Francisco Branco — #   Hello there ! 👋  #" />
+  <img src="./assets/francisco-branco.svg" width="850" alt="Francisco Branco — #  Hello there ! 👋  #" />
 </p>
 
 ### 🌐 Languages
